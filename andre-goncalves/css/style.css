@@ -1,0 +1,49 @@
+body {
+    background-color: #212121;
+    color: #E4E4E4;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+h1, h2, h4 {
+    text-align: center;
+    color: #FFADFF;
+}
+
+h3 {
+    color: #FFADFF;
+}
+
+nav {
+    text-align: center;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+a {
+    color: #FFADFF;
+    text-decoration: none;
+}
+
+div {
+    text-align: center;
+}
+
+/* AULA 02 */
+
+nav {
+    padding: 10px;
+    border-bottom: 1px solid #676767;
+}
+
+hr {
+    width: 52%;
+    border-color: black;
+}
+
+section {
+    margin: 10px auto;
+    width: 50%;
+    padding: 20px;
+    background-color: #343434;
+    border-radius: 15px;
+}
